@@ -1,5 +1,12 @@
 # rmapi-js
 
+> [!IMPORTANT]
+> This repository is archived. rmapi-js now lives in
+> [hafacc/rmapi](https://github.com/hafacc/rmapi/tree/main/js), built on the rmapi Rust
+> core, and is published from there as `rmapi-js` 15.0.0 and later, with
+> [new docs](https://hafa.cc/rmapi/). Version 14.4.3 is the last release from this
+> repository, and its code and docs below are kept for reference.
+
 [![build](https://github.com/erikbrinkman/rmapi-js/actions/workflows/build.yml/badge.svg)](https://github.com/erikbrinkman/rmapi-js/actions/workflows/build.yml)
 [![docs](https://img.shields.io/badge/docs-docs-blue)](https://erikbrinkman.github.io/rmapi-js/modules.html)
 [![npm](https://img.shields.io/npm/v/rmapi-js)](https://www.npmjs.com/package/rmapi-js)
